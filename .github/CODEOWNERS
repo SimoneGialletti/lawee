@@ -1,0 +1,15 @@
+# Sensitive paths: Simone must approve (see AGENTS.md).
+/wrangler.jsonc         @SimoneGialletti
+/public/_headers        @SimoneGialletti
+/public/robots.txt      @SimoneGialletti
+/public/index.html      @SimoneGialletti
+/lawee/build.py         @SimoneGialletti
+/.github/               @SimoneGialletti
+/AGENTS.md              @SimoneGialletti
+/CLAUDE.md              @SimoneGialletti
+/.claude/               @SimoneGialletti
+/.agents/               @SimoneGialletti
+/.codex/                @SimoneGialletti
+/lawee/media/           @SimoneGialletti
+/lawee/src/sprite.svg   @SimoneGialletti
+/lawee/src/story.js     @SimoneGialletti
