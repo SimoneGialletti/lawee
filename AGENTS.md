@@ -1,38 +1,38 @@
-# Guida per gli agenti
+# Agent guide
 
-Lawee è una demo guidata statica: JS, CSS e HTML senza framework e senza dipendenze. Il README spiega la storia, i file e il formato dei passi: leggilo prima di cambiare qualcosa.
+Lawee is a static guided demo: plain JS, CSS and HTML, no framework and no dependencies. The README (in Italian) explains the story, the files and the step format: read it before changing anything.
 
-## Come si lavora
+## How we work
 
-- Una issue, un branch, una PR. Parti solo da issue con l'etichetta `pronta-per-agente` e con i criteri di accettazione scritti.
-- Se la issue ha `serve-piano`, scrivi il piano in un commento e aspetta l'approvazione prima di toccare il codice.
-- Un file ha un solo agente alla volta. Se una PR aperta tocca già un file che ti serve, fermati e dillo nella issue.
-- PR piccole: fai quello che chiede la issue e nient'altro. Quello che noti in più diventa una nuova issue.
-- Testi, commit e PR in italiano.
+- One issue, one branch, one PR. Only start from issues labelled `ready-for-agent` with written acceptance criteria.
+- If the issue is labelled `needs-plan`, write the plan in a comment and wait for approval before touching code.
+- A file has one agent at a time. If an open PR already touches a file you need, stop and say so in the issue.
+- Small PRs: do what the issue asks and nothing else. Anything else you notice becomes a new issue.
+- Issues, commits, PRs and code comments are in English. The demo copy (what the viewer reads) stays in Italian.
 
-## Controlli prima di aprire la PR
+## Checks before opening the PR
 
-1. `python3 lawee/build.py` deve finire senza errori.
-2. `public/lawee-umhudb/index.html` è generato: non modificarlo a mano, ricostruiscilo e mettilo nello stesso commit dei sorgenti.
-3. Apri la pagina con `?fast` e guarda tutti i 14 passi, a 360 px e su desktop, senza errori in console.
-4. Rileggi il diff a contesto fresco (al massimo tre giri) e scrivi nella PR che cosa hai verificato e che cosa no.
+1. `python3 lawee/build.py` must finish without errors.
+2. `public/lawee-umhudb/index.html` is generated: never edit it by hand; rebuild it and commit it together with the sources.
+3. Open the page with `?fast` and watch all 14 steps, at 360 px and on desktop, with no console errors.
+4. Re-read the diff with fresh context (three rounds at most) and state in the PR what you verified and what you did not.
 
-## Percorsi sensibili
+## Sensitive paths
 
-Le PR che toccano questi percorsi non si uniscono senza il via di Simone. Mettici l'etichetta `percorso-sensibile`.
+PRs touching these paths are not merged without Simone's approval. Label them `sensitive-path`.
 
-- Deploy e riservatezza: `wrangler.jsonc`, `public/_headers`, `public/robots.txt`, `public/index.html`, `lawee/build.py`.
-- CI e permessi degli agenti: `.github/`, `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.codex/`.
-- Licenze: `lawee/media/`, `lawee/src/sprite.svg`.
-- Contenuto che il cliente legge: `lawee/src/story.js`.
+- Deploy and privacy: `wrangler.jsonc`, `public/_headers`, `public/robots.txt`, `public/index.html`, `lawee/build.py`.
+- CI and agent permissions: `.github/`, `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.codex/`.
+- Licences: `lawee/media/`, `lawee/src/sprite.svg`.
+- Copy the client reads: `lawee/src/story.js`.
 
-## Cose da non fare
+## Do not
 
-- Non pubblicare: il deploy lo decide Simone.
-- Non unire PR, non cambiare impostazioni del repo, non aggiungere secret.
-- Non cambiare lo slug dell'indirizzo, le regole `noindex`, i contatti o le norme citate senza una issue che lo chieda in modo esplicito.
-- Non aggiungere dipendenze o framework.
+- Do not deploy: Simone decides when to release.
+- Do not merge PRs, change repository settings or add secrets.
+- Do not change the address slug, the `noindex` rules, the contacts or the cited laws unless an issue asks for it explicitly.
+- Do not add dependencies or frameworks.
 
-## Linee guida per chi rivede
+## Review guidelines
 
-Chi rivede lascia commenti e non scrive codice. Segnala soprattutto: passi della demo che si rompono, differenze tra sorgenti e file generato, regressioni a 360 px, modifiche a percorsi sensibili non dichiarate, testi o norme cambiati senza che la issue lo chieda.
+Reviewers leave comments and do not write code. Flag above all: demo steps that break, sources and generated file out of sync, regressions at 360 px, undeclared changes to sensitive paths, copy or cited laws changed without the issue asking for it.

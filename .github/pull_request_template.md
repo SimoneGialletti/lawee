@@ -1,23 +1,23 @@
-## Che cosa cambia
+## What changes
 
-<!-- Due o tre righe. -->
+<!-- Two or three lines. -->
 
-Chiude #
+Closes #
 
-## Criteri di accettazione
+## Acceptance criteria
 
-<!-- Copia quelli della issue e spunta quelli verificati. -->
+<!-- Copy them from the issue and tick the ones you verified. -->
 
 - [ ] 
 
-## Verifica
+## Verification
 
-- [ ] `python3 lawee/build.py` senza errori, file generato nello stesso commit
-- [ ] Tutti i passi guardati con `?fast` a 360 px e su desktop, console pulita
-- [ ] Diff riletto a contesto fresco
+- [ ] `python3 lawee/build.py` runs clean, generated file in the same commit
+- [ ] All steps watched with `?fast` at 360 px and on desktop, clean console
+- [ ] Diff re-read with fresh context
 
-Non verificato:
+Not verified:
 
-## Percorsi sensibili
+## Sensitive paths
 
-- [ ] Questa PR tocca percorsi sensibili (vedi `AGENTS.md`) e aspetta il via di Simone
+- [ ] This PR touches sensitive paths (see `AGENTS.md`) and waits for Simone's approval

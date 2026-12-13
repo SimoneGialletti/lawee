@@ -1,0 +1,31 @@
+name: Work item
+description: A change to the demo, a defect or a production signal
+labels: ["needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is needed and why
+      description: The problem or request, in a few lines. For a defect, how to reproduce it (demo step, device).
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: A list of verifiable items. The issue is ready for an agent only when this list is complete.
+      placeholder: |
+        - [ ] At step 9, at 360 px, the button stays visible
+        - [ ] No console errors with ?fast
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files involved (if known)
+      description: Lets the orchestrator avoid putting two agents on the same file.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this issue must not touch.

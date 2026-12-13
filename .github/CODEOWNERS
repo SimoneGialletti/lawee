@@ -1,4 +1,4 @@
-# Percorsi sensibili: serve il via di Simone (vedi AGENTS.md).
+# Sensitive paths: Simone must approve (see AGENTS.md).
 /wrangler.jsonc         @SimoneGialletti
 /public/_headers        @SimoneGialletti
 /public/robots.txt      @SimoneGialletti
